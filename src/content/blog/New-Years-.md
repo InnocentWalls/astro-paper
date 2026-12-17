@@ -3,7 +3,7 @@ author: InnocentWalls
 pubDatetime: 2026-12-31T00:00:00Z
 modDatetime: null
 title: 2026年振り返り
-slug: New-Years-
+slug: New-Years-Eve-2026
 featured: false
 draft: false
 tags:
