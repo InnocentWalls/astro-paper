@@ -25,7 +25,7 @@ description: ""
 
 # 旅行
 
-今年も様々な場所に行きましたが、GWに行った沖縄のAQUASENSE Hotel ＆Resort
+今年も様々な場所に行きましたが、なによりGWに行った沖縄のAQUASENSE Hotel ＆Resort
 のベランダからの眺めが脳に焼き付いて離れない
 
 ![ceb15ed4ad0e85b7_%28%E5%A4%A7%29.jpeg](https://image.weight100kg.dev/blog-images/22c3582f5d2f.jpeg)
@@ -46,14 +46,7 @@ description: ""
 
 まずはこれを見てくれ
 
-<iframe
-  class="aspect-video w-full"
-  src="https://www.youtube.com/embed/g0UwIWrXZQc"
-  title="YouTube video player"
-  frameborder="0"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-  allowfullscreen
-></iframe>
+[https://www.youtube.com/watch?v=g0UwIWrXZQc](https://www.youtube.com/watch?v=g0UwIWrXZQc)
 
 m-floが今年3月に出した新曲のMVだ　m-flo知らないガキは弐寺からやり直して
 
@@ -63,14 +56,7 @@ m-floが今年3月に出した新曲のMVだ　m-flo知らないガキは弐寺�
 
 そしてAve MujicaってなんやねんとYoutubeでググると・・・
 
-<iframe
-  class="aspect-video w-full"
-  src="https://www.youtube.com/embed/iY1sYCi_NSw"
-  title="YouTube video player"
-  frameborder="0"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-  allowfullscreen
-></iframe>
+[video](https://www.youtube.com/watch?v=iY1sYCi_NSw)
 
 こんなの情緒おかしくなるやん
 
@@ -80,7 +66,7 @@ m-floが今年3月に出した新曲のMVだ　m-flo知らないガキは弐寺�
 
 Geminiもいきなり中年ギター未経験デブからAve Mujica弾きてえ！と相談され困惑したかもしれませんが、AIとして産まれた自分の運命を呪っていただくとして、いきなりAve Mujica楽曲弾くために7弦ギター買うのは良くないから、普通のギターで何曲か弾けるようになったら7弦考えて良いんじゃない？って諭されました。
 
-そして無事に猛練習の末、初心者曲と良く言われるAmerican IdiotとEnterSandmanとNeverFadeAwayが弾けるようになったので、またGeminiに相談するわけです　7弦欲しいと
+そして無事に猛練習の末、初心者曲と良く言われるAmerican IdiotsとEnterSandmanとNeverFadeAwayが弾けるようになったので、またGeminiに相談するわけです　7弦欲しいと
 
 そして色々ネットの海を彷徨った結果・・・
 
