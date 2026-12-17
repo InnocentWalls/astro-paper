@@ -46,7 +46,14 @@ description: ""
 
 まずはこれを見てくれ
 
-[https://www.youtube.com/watch?v=g0UwIWrXZQc](https://www.youtube.com/watch?v=g0UwIWrXZQc)
+<iframe
+  class="aspect-video w-full"
+  src="https://www.youtube.com/embed/g0UwIWrXZQc"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen
+></iframe>
 
 m-floが今年3月に出した新曲のMVだ　m-flo知らないガキは弐寺からやり直して
 
@@ -56,7 +63,14 @@ m-floが今年3月に出した新曲のMVだ　m-flo知らないガキは弐寺�
 
 そしてAve MujicaってなんやねんとYoutubeでググると・・・
 
-[video](https://www.youtube.com/watch?v=iY1sYCi_NSw)
+<iframe
+  class="aspect-video w-full"
+  src="https://www.youtube.com/embed/iY1sYCi_NSw"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen
+></iframe>
 
 こんなの情緒おかしくなるやん
 
